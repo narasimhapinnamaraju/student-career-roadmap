@@ -1,0 +1,6 @@
+{
+  "name": "Placement Readiness Tracker",
+  "description": "Student Career Roadmap and Placement Readiness Tracking System with LocalStorage persistence",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
